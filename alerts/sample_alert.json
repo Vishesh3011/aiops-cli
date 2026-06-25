@@ -1,0 +1,13 @@
+{
+  "alert_name": "HighErrorRate",
+  "severity": "critical",
+  "service": "payment-api",
+  "message": "Error rate exceeded 10% threshold for 5 minutes",
+  "metrics": {
+    "error_rate": "12.4%",
+    "request_rate": "340 rpm",
+    "p99_latency_ms": 2800
+  },
+  "timestamp": "2026-06-25T10:00:00Z",
+  "grafana_url": "http://localhost:3000/d/abc123"
+}
